@@ -9,7 +9,7 @@ let allScores = [
     [89, 95, 98],
     [93, 97,94]
 ];
-console.log(allScores);
+console.log("All Scores:", allScores);
 
 /*Challenge 2: Build a Seating Grid
 You want to model three rows of seats in a theater with four seats per row. Create
@@ -23,4 +23,18 @@ let theaterSeating = [
     ["B1", "B2", "B3", "B4"],
     ["C1", "C2", "C3", "C4"]
 ];
-console.log(theaterSeating);
+console.log("Theater Seating:", theaterSeating);
+
+/*Challenge 3: Form a Multi-Dimensional Contact List
+Create a 2D array named contactsList where each inner array represents one
+contact’s info. For now, store three pieces of information in each inner array, such
+as ["Name", "Email", "Phone"]. Create two of these inner arrays in
+contactsList.
+1. Define the outer array contactsList.
+2. Insert two inner arrays, each with three strings representing a contact’s
+details.*/
+let contactsList = [
+    ["ABC", "ABC@gmail.com", "1234567890"],
+    ["XYZ", "XYZ@gmail.com", "9876543210"]
+];
+console.log("Contacts List:", contactsList);
